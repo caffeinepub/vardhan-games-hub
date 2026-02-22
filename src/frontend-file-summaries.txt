@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that initializes the backend actor and renders the complete page layout including Navbar, SearchBar, HeroSection, HomePage, and Footer components.",
+  "frontend/src/components/Navbar.tsx": "Fixed navigation bar component with responsive hamburger menu for mobile, displaying Home, Games, Categories, About, Contact menu items with red hover effects and smooth transitions.",
+  "frontend/src/components/SearchBar.tsx": "Search bar component with search icon positioned below the navbar, featuring dark theme styling with red accents and focus states.",
+  "frontend/src/components/HeroSection.tsx": "Hero section component displaying \"Download Free PC & Android Games\" headline with background image, fade-in animations, decorative elements, and call-to-action button.",
+  "frontend/src/components/GameCard.tsx": "Reusable game card component displaying game thumbnail image from thumbnailUrl above the game name, with description, file size badge, download count, and download button featuring hover animations and red accent styling.",
+  "frontend/src/components/GameCategorySection.tsx": "Category section component that renders a title and grid of game cards with loading states and responsive layout for mobile and desktop.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright text \"© 2026 Vardhan Games Hub – All Rights Reserved\" and attribution link to caffeine.ai with UTM tracking.",
+  "frontend/src/pages/HomePage.tsx": "Home page component that fetches and displays five game category sections (Trending, Action, Battleground, Racing, Popular Downloads) using the backend data.",
+  "frontend/src/hooks/useGames.ts": "Custom React Query hooks for fetching games from the backend by category, all games, or individual game by name with proper loading and error states.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining black and red color scheme for dark theme, including custom animations for fade-in and slide-in effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom colors (black/red scheme), border radius, shadows, and animations for the gaming website aesthetic."
+}

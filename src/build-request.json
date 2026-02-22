@@ -1,0 +1,42 @@
+{
+  "kind": "build_request",
+  "title": "Add game thumbnail images above game names in game cards",
+  "projectName": "Vardhan Games Hub",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "text": "Update the GameCard component to display the game thumbnail image above the game name. The thumbnail should use the existing 'thumbnail' field from the game data and be rendered as an img element with appropriate styling to match the dark theme aesthetics.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-final"
+        ],
+        "quotes": [
+          "Yes add pictures on above of game name"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Game thumbnail images are displayed above the game name in all game cards",
+        "Images are properly sized and styled to fit within the card layout",
+        "Images maintain aspect ratio and use object-fit for proper display",
+        "The image layout respects the existing hover animations and dark theme styling",
+        "All game cards across all category sections (Trending, Action, Battleground, Racing, Popular Downloads) display thumbnails correctly"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the backend Game type or data structure",
+    "Preserve existing GameCard hover animations and styling",
+    "Maintain responsive design for mobile, tablet, and desktop"
+  ],
+  "nonGoals": [
+    "Changing the game data structure in the backend",
+    "Adding new game categories",
+    "Modifying the layout of category sections"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

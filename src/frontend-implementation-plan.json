@@ -1,0 +1,25 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add game thumbnail images above game names in game cards",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Update the GameCard component to display the game thumbnail image above the game name using the existing thumbnailUrl field from the game data",
+      "acceptanceCriteria": [
+        "Game thumbnail images are displayed above the game name in all game cards",
+        "Images are properly sized and styled to fit within the card layout",
+        "Images maintain aspect ratio and use object-fit for proper display",
+        "The image layout respects the existing hover animations and dark theme styling",
+        "All game cards across all category sections (Trending, Action, Battleground, Racing, Popular Downloads) display thumbnails correctly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GameCard.tsx",
+          "operation": "modify",
+          "description": "Add an img element above the game name that displays the thumbnail using the thumbnailUrl field from the Game interface. Style the image with appropriate width, height, object-fit cover to maintain aspect ratio, and rounded corners to match the card's dark theme aesthetics. Ensure the image respects existing hover animations and card layout structure. The thumbnail should be contained within the existing card dimensions and maintain responsive behavior across mobile, tablet, and desktop viewports."
+        }
+      ]
+    }
+  ]
+}
